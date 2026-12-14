@@ -22,3 +22,7 @@ The atlas passed the ChatGPT Work structural sprite-sheet validator. Direction p
 
 Créditos:
 Hecho por Lournyx Matterssmith [Lou-Nyx].
+
+## 2026-12-14 — Social Mati: recursos públicos de presentación
+
+Por solicitud del propietario se incorporan dos recortes de su referencia visual, sin interfaz del teléfono ni datos de conversación: `assets/social-mati/banner.jpg` (320×120) y `assets/social-mati/avatar.jpg` (72×68). Son recursos estáticos JPEG para probar dos tarjetas AI Rich desde Aura Reed; no son un servicio social activo. La publicación se limita a alpha del repositorio público App-Matter, sin cambios de runtime, cifrado ni promoción a stable. Los clientes pueden bloquear imágenes remotas; comprobar render real. Créditos: Hecho por Lournyx Matterssmith [Lou-Nyx].
