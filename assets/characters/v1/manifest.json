@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "source": "Referencia visual aportada por el propietario el 15 de diciembre de 2026; recortes estáticos, no arte maestro ni fondos transparentes",
+  "size": {
+    "width": 48,
+    "height": 32
+  },
+  "assets": [
+    {
+      "id": "social-mati/character",
+      "path": "social-mati/character.jpg",
+      "git_blob": "b9d3d75ee768feb9720511229b6f806e4eb6e603",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/character",
+      "path": "matterbot/character.jpg",
+      "git_blob": "849d6cbd877715ee7630e15d70ae821786652342",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/avatar",
+      "path": "social-mati/avatar.jpg",
+      "git_blob": "82ea61afa3599b76ef4c763b01c2142c0317da92",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/avatar",
+      "path": "matterbot/avatar.jpg",
+      "git_blob": "556f268114bba997af9d13f4812c625b1412e5ff",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/expression-happy",
+      "path": "social-mati/expression-happy.jpg",
+      "git_blob": "5844d5459cce3415361167abca903d7161ac90ee",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/expression-greeting",
+      "path": "social-mati/expression-greeting.jpg",
+      "git_blob": "07ca3f2824c5d082dbb91adfc1ea4912d69bf3ec",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/expression-question",
+      "path": "social-mati/expression-question.jpg",
+      "git_blob": "9f4a6290d15f124e967a6422178eff94b48079a5",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/expression-excited",
+      "path": "social-mati/expression-excited.jpg",
+      "git_blob": "2debbd1b34d9e35b7317bba21c4c1fcb22996bd6",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/expression-listening",
+      "path": "social-mati/expression-listening.jpg",
+      "git_blob": "24ec06a14199eceb4cb2d2b35c80ddd2d675a118",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/expression-reading",
+      "path": "social-mati/expression-reading.jpg",
+      "git_blob": "77bc2e961f8f731dd1b7c9c4557f8546219c9da9",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/expression-focus",
+      "path": "social-mati/expression-focus.jpg",
+      "git_blob": "11c7a5e532a652cdfca7b6d973d54754cced03d7",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/expression-sleep",
+      "path": "social-mati/expression-sleep.jpg",
+      "git_blob": "e6c85ffba957f2fe4d00072e6ab95db77fff4b01",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/expression-greeting",
+      "path": "matterbot/expression-greeting.jpg",
+      "git_blob": "cb0e50510efe5ac66b79b862239e1b511cc93600",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/expression-talking",
+      "path": "matterbot/expression-talking.jpg",
+      "git_blob": "b58cd5e1c7d9460e30db97999a2ddb591d381e02",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/expression-excited",
+      "path": "matterbot/expression-excited.jpg",
+      "git_blob": "130c1d56127feb3830092842c0ba7280e658b482",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/expression-break",
+      "path": "matterbot/expression-break.jpg",
+      "git_blob": "3b6cfee112ec800078dcc302bb45162ce4042276",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/expression-working",
+      "path": "matterbot/expression-working.jpg",
+      "git_blob": "4ad2454d0b01426c9946abc77ebaa51fb35d7bd1",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/expression-focus",
+      "path": "matterbot/expression-focus.jpg",
+      "git_blob": "48860b3941ac9b90fa1d704383d020c1ccfbddda",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/expression-reading",
+      "path": "matterbot/expression-reading.jpg",
+      "git_blob": "dc4cba6b03e685e4faabf782e8d885f101586ae6",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/expression-sleep",
+      "path": "matterbot/expression-sleep.jpg",
+      "git_blob": "b0cb406816e277efee1b7672640ceee1e6387baa",
+      "usage": "reference-only: identidad visual ambigua; usar pet-sleep en runtime"
+    },
+    {
+      "id": "social-mati/pet-idle",
+      "path": "social-mati/pet-idle.jpg",
+      "git_blob": "bf7e368a86060d94567eeff9eba1fae5d162d516",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/pet-love",
+      "path": "social-mati/pet-love.jpg",
+      "git_blob": "32060d71cd25e1ec7c5f5a901dae01d11e9cce23",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/pet-sleep",
+      "path": "social-mati/pet-sleep.jpg",
+      "git_blob": "802762e0b5a6c21f0960e71fff53c4edd38ceb56",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/pet-reading",
+      "path": "social-mati/pet-reading.jpg",
+      "git_blob": "f4971400ddfc88b051134eb0fba63785aee00b3c",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/pet-listening",
+      "path": "social-mati/pet-listening.jpg",
+      "git_blob": "f6e95de235a295e8a7303c81eb14a491aed8e692",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "social-mati/pet-happy",
+      "path": "social-mati/pet-happy.jpg",
+      "git_blob": "378fadad556232d55466215e3064bebca45aab65",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/pet-idle",
+      "path": "matterbot/pet-idle.jpg",
+      "git_blob": "b38d0755e765331bf310e5ea71b8494bb8777bab",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/pet-happy",
+      "path": "matterbot/pet-happy.jpg",
+      "git_blob": "3a0967981e3cf44ca60a2cfe563bb0e09f484db9",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/pet-play",
+      "path": "matterbot/pet-play.jpg",
+      "git_blob": "d3b6b83cd17ba045058bbf1ea696f4f1fa679a0e",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/pet-focus",
+      "path": "matterbot/pet-focus.jpg",
+      "git_blob": "cd1b8dbe2a38c210453f4172fa26e485d31416e3",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/pet-sleep",
+      "path": "matterbot/pet-sleep.jpg",
+      "git_blob": "06e35dfae6bba529d6bdfc3ec538470e6b4c9e16",
+      "usage": "compact-preview"
+    },
+    {
+      "id": "matterbot/pet-working",
+      "path": "matterbot/pet-working.jpg",
+      "git_blob": "32acefe9475d7a6c87a77bc4d26665d0c0f99ee5",
+      "usage": "compact-preview"
+    }
+  ],
+  "credits": "Hecho por Lournyx Matterssmith [Lou-Nyx]"
+}

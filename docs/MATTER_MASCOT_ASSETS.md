@@ -1,3 +1,7 @@
+## 2026-12-15 — Catálogo visual compacto v1
+
+32 JPEG individuales de 48 × 32, derivados por recorte de la lámina del propietario; 2 personajes, 2 avatares, 16 expresiones y 12 mascotas. Manifiesto versionado en `assets/characters/v1/manifest.json` con hashes Git comprobados contra los archivos locales. Se conservan los banner/avatar anteriores. La expresión sleep del personaje Global se archiva como referencia ambigua; utilizar su zorro dormido en runtime. Son miniaturas con fondo, no originales de alta resolución ni ilustraciones nuevas. Sin cambios de producción; render real pendiente. Créditos: Hecho por Lournyx Matterssmith [Lou-Nyx].
+
 ## 2026-12-15 — Matterbot Global: miniatura compacta
 
 Se incorpora `assets/matterbot/preview.jpg` (96 × 48, JPEG, 1178 bytes), recorte directo de la referencia del propietario, con identidad masculina Global y sin botones. Recurso estático, no fotografía adjunta ni prueba de render. Pendientes: ilustraciones independientes de los dos personajes y mascotas, expresiones, banners por estado y validación WhatsApp. Sólo alpha. Créditos: Hecho por Lournyx Matterssmith [Lou-Nyx].
