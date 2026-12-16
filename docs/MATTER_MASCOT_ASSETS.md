@@ -1,3 +1,7 @@
+## 2026-12-15 — Matterbot Global: miniatura compacta
+
+Se incorpora `assets/matterbot/preview.jpg` (96 × 48, JPEG, 1178 bytes), recorte directo de la referencia del propietario, con identidad masculina Global y sin botones. Recurso estático, no fotografía adjunta ni prueba de render. Pendientes: ilustraciones independientes de los dos personajes y mascotas, expresiones, banners por estado y validación WhatsApp. Sólo alpha. Créditos: Hecho por Lournyx Matterssmith [Lou-Nyx].
+
 # Matter mascot assets
 
 The full sprite atlas is `assets/pets/matter/Matter-spritesheet.png`. It uses the Work v2 layout, 1536 × 2288 pixels, with 192 × 208 pixel cells, eight columns, eleven rows, and transparent unused cells.

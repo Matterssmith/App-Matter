@@ -1,3 +1,7 @@
+## 2026-12-15 — Matterbot Global: miniatura compacta
+
+Se incorpora `assets/matterbot/preview.jpg` (96 × 48, JPEG, 1178 bytes), recorte directo de la referencia del propietario, con identidad masculina Global y sin botones. Recurso estático, no fotografía adjunta ni prueba de render. Pendientes: ilustraciones independientes de los dos personajes y mascotas, expresiones, banners por estado y validación WhatsApp. Sólo alpha. Créditos: Hecho por Lournyx Matterssmith [Lou-Nyx].
+
 ## 2026-12-14 — Identidad Matter
 
 Ejemplo Rich renombrado sin alterar sus bytes ni recursos. Nomenclatura externa retirada de la documentación. README revisado. Sin despliegue.
