@@ -1,3 +1,7 @@
+## 2026-12-15 — Integridad de miniatura Matterbot
+
+JPEG corregido y cotejado contra el hash Git del archivo local (67d39069f2987e156abd7ea89abd62a3a520ae92). Sin cambios de runtime. Créditos: Hecho por Lournyx Matterssmith [Lou-Nyx].
+
 ## 2026-12-15 — Matterbot Global: miniatura compacta
 
 Se incorpora `assets/matterbot/preview.jpg` (96 × 48, JPEG, 1178 bytes), recorte directo de la referencia del propietario, con identidad masculina Global y sin botones. Recurso estático, no fotografía adjunta ni prueba de render. Pendientes: ilustraciones independientes de los dos personajes y mascotas, expresiones, banners por estado y validación WhatsApp. Sólo alpha. Créditos: Hecho por Lournyx Matterssmith [Lou-Nyx].
