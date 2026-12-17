@@ -199,5 +199,45 @@
       "usage": "compact-preview"
     }
   ],
-  "credits": "Hecho por Lournyx Matterssmith [Lou-Nyx]"
+  "credits": "Hecho por Lournyx Matterssmith [Lou-Nyx]",
+  "command_linkpreviews": {
+    "size": {
+      "width": 144,
+      "height": 32
+    },
+    "format": "jpeg",
+    "assets": [
+      {
+        "id": "matterbot/linkpreview/update",
+        "path": "assets/matterbot/linkpreview/update.jpg",
+        "git_blob": "9823a7d548bd9c4d03aa1254b329c0aafdf1ac15",
+        "usage": "ultra-compact-command-banner"
+      },
+      {
+        "id": "matterbot/linkpreview/restart",
+        "path": "assets/matterbot/linkpreview/restart.jpg",
+        "git_blob": "6d2855b7359a622e5f28d9bbc4a63b28f3ce5270",
+        "usage": "ultra-compact-command-banner"
+      },
+      {
+        "id": "matterbot/linkpreview/changelog",
+        "path": "assets/matterbot/linkpreview/changelog.jpg",
+        "git_blob": "18979a10624ab88a1d8c9308759331728553628d",
+        "usage": "ultra-compact-command-banner"
+      },
+      {
+        "id": "matterbot/linkpreview/status",
+        "path": "assets/matterbot/linkpreview/status.jpg",
+        "git_blob": "471bd3c3b168ca1c275ceb18d158af80364cd248",
+        "usage": "ultra-compact-command-banner"
+      },
+      {
+        "id": "matterbot/linkpreview/vault",
+        "path": "assets/matterbot/linkpreview/vault.jpg",
+        "git_blob": "2dc332b94f1449116d1776cc25480d687063b224",
+        "usage": "ultra-compact-command-banner"
+      }
+    ],
+    "note": "Recortes panorámicos derivados de la lámina de banners aportada por el propietario. Vault se conserva en catálogo; no publicar en respuestas sensibles."
+  }
 }
